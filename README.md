@@ -5,7 +5,7 @@ A powerful and intuitive platform to track, manage, and monitor funding sources,
 ![Funding Monitor Banner](https://via.placeholder.com/800x300?text=Funding+Monitor)  
 *(Replace with your actual project screenshot or logo later)*
 
-## ✨ Features
+## ✨ Features are our main concentration 
 
 - **Real-time Funding Tracking** — Monitor all your funding sources, grants, donations, and investments in one place.
 - **Dashboard Analytics** — Visual charts and insights on total funding, utilization, upcoming deadlines, and burn rate.
@@ -50,3 +50,4 @@ yarn install
 # Set up environment variables
 cp .env.example .env
 # Then edit .env with your configuration
+
